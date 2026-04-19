@@ -1,0 +1,34 @@
+# Planilhas com dados reais — nunca subir para o repositório
+*.xlsx
+*.xls
+*.csv
+
+# Pasta local da aplicação
+PlanilhaAutomacao/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
